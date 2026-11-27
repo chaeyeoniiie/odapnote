@@ -36,7 +36,7 @@ async def lifespan(app):
         app.state.backend_client=client
         yield
 
-app=FastAPI(lifespan=lifespan,title='Pill수확인 · RTX 5080 gateway')
+app=FastAPI(lifespan=lifespan,title='Re:Pill · RTX 5080 gateway')
 
 async def forward(request,path):
     try:origin=backend_url()
