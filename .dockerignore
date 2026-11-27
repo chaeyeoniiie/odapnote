@@ -1,0 +1,17 @@
+.git
+.venv
+venv
+**/__pycache__
+**/*.pyc
+**/*.pt
+.env
+.env.*
+.model-cache
+.local
+data
+server/data
+release-assets
+tests
+docs
+*.zip
+*.log
