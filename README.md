@@ -4,7 +4,7 @@
 
 Re:Pill은 사진 속 알약을 찾아 **색상·모양·각인·분할선**을 분석하고, 어떤 의약품과 비슷한지 후보와 비교 근거를 보여주는 서비스입니다. 여러 알약이 담긴 사진도 알약별로 결과를 확인할 수 있습니다.
 
-👉 **[Re:Pill 사용하기](https://odapnote-gateway-production.up.railway.app)**
+ **[Re:Pill 사용하기](https://odapnote-gateway-production.up.railway.app)**
 
 별도 설치나 로그인 없이 PC·스마트폰의 웹 브라우저에서 이용할 수 있습니다.
 
