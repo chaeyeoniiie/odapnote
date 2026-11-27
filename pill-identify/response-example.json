@@ -1,0 +1,69 @@
+{
+  "pills": [
+    {
+      "bbox": [
+        10,
+        20,
+        100,
+        80
+      ],
+      "status": "candidate",
+      "attrs": {
+        "color": [
+          {
+            "label": "노랑",
+            "probability": 0.9
+          }
+        ],
+        "shape": [
+          {
+            "label": "원형",
+            "probability": 0.9
+          }
+        ],
+        "imprint": {
+          "text": "A1"
+        },
+        "line": {
+          "label": "없음",
+          "presence_probability": 0.1
+        }
+      },
+      "top_k": [
+        {
+          "item": "EXAMPLE-A",
+          "name": "시연용 품목 A",
+          "score": 0.9,
+          "rank": 1,
+          "match": {
+            "color": {
+              "catalog": "노랑",
+              "score": 0.9,
+              "ok": true
+            },
+            "shape": {
+              "catalog": "원형",
+              "score": 0.9,
+              "ok": true
+            },
+            "line": {
+              "catalog": "없음",
+              "score": 0.9,
+              "ok": true
+            },
+            "imprint": {
+              "catalog": {
+                "front": [
+                  "A1"
+                ],
+                "back": []
+              },
+              "score": 0.9,
+              "ok": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
