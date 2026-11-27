@@ -1,0 +1,28 @@
+{
+  "samples": [
+    {
+      "id": "example-01",
+      "title": "테스트 사진 1",
+      "image": "/samples/example-01.png",
+      "pill_count": 4,
+      "reference_names": [
+        "기넥신에프정(은행엽엑스)(수출용)",
+        "카나브정 60mg",
+        "로수젯정10/5밀리그램",
+        "제미메트서방정 50/1000mg"
+      ]
+    },
+    {
+      "id": "example-02",
+      "title": "테스트 사진 2",
+      "image": "/samples/example-02.png",
+      "pill_count": 4,
+      "reference_names": [
+        "케이캡정 50mg",
+        "울트라셋이알서방정",
+        "동아가바펜틴정 800mg",
+        "보령부스파정 5mg"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Re:Pill 운영·배포 안내
 
-공개 서비스: [Re:Pill 열기](https://odapnote-gateway-production.up.railway.app)
+공개 서비스: [Re:Pill 열기](https://re-pill.up.railway.app)
 
 Railway에서 사진 업로드 UI와 API 중계를 제공하고, 실제 추론은 별도의 로컬 RTX 5080 서버에서 수행합니다.
 
