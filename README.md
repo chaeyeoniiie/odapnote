@@ -4,6 +4,8 @@
 
 Re:Pill은 사진 속 여러 알약을 찾아 **색상·모양·각인·분할선**을 분석하고, 의약품 후보와 비교 근거를 보여주는 웹 서비스입니다.
 
+## 현재 서비스는 활성화 되어있지 않습니다. 
+
 **[서비스 이용하기](https://re-pill.up.railway.app)** · [사용 가이드](docs/USAGE.md) · [운영·배포 안내](docs/DEPLOYMENT.md) · [모델 다운로드](https://github.com/chaeyeoniiie/odapnote/releases/tag/models)
  · [계획서](docs/plan.pdf) · [발표자료](<docs/presentation(RePill).pdf>)
 
