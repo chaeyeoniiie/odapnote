@@ -166,7 +166,7 @@ $env:INFERENCE_API_KEY="replace-with-your-server-key"
 | 역할 | 모델 | 파일 |
 |---|---|---|
 | 알약 검출 | YOLO11s · VAIPE 파인튜닝 | `pill_detector.pt` |
-| 색상 | ResNet50 · From scratch | `color.pt` |
+| 색상 | ResNet18 · From scratch | `color.pt` |
 | 모양 | ResNet18 · From scratch | `shape.pt` |
 | 각인 | PARSeq v12 · 사전학습 PARSeq 기반의 지식증류를 포함한 다단계 도메인 적응 학습 | `parseq_v12.pt` |
 | 분할선 | ConvNeXt-Tiny · From scratch| `score.pt` |
